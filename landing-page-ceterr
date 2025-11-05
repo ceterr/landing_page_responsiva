@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Black Friday CETERR — Começar ou Regularizar</title>
+  <meta name="description" content="Aproveite 20% de desconto em cursos técnicos e condições especiais para regularização. Faça o teste vocacional ou renegocie pelo WhatsApp." />
+  <meta name="theme-color" content="#0f172a" />
+  
+  <!-- META PIXEL (substitua PIXEL_ID pelo seu) -->
+  <script>
+    !(function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+    n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;
+    n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;
+    t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)})(window, document,'script','https://connect.facebook.net/en_US/fbevents.js');
+    fbq('init', 'PIXEL_ID');
+    fbq('track', 'PageView');
+  </script>
+  <noscript><img height="1" width="1" style="display:none" src="https://www.facebook.com/tr?id=PIXEL_ID&ev=PageView&noscript=1"/></noscript>
+
+  <style>
+    :root{
+      --bg:#0f172a;/* slate-900 */
+      --card:#111827;/* gray-900 */
+      --text:#e5e7eb;/* gray-200 */
+      --muted:#94a3b8;/* slate-400 */
+      --accent:#22d3ee;/* cyan-400 */
+      --brand:#00e676;/* green-ish for CTA */
+      --danger:#f43f5e;/* rose-500 */
+      --yellow:#fbbf24;/* amber-400 */
+    }
+    *{box-sizing:border-box}
+    html,body{margin:0;padding:0;background:linear-gradient(180deg,var(--bg),#020617);color:var(--text);font-family:system-ui,-apple-system,Segoe UI,Roboto,Ubuntu,"Helvetica Neue",Arial,sans-serif}
+    a{color:inherit;text-decoration:none}
+    .container{max-width:960px;margin:0 auto;padding:24px}
+    header{display:flex;flex-direction:column;gap:16px;align-items:center;text-align:center;margin:16px 0 24px}
+    header .badge{display:inline-flex;gap:8px;align-items:center;border:1px solid rgba(255,255,255,.08);padding:6px 12px;border-radius:999px;background:rgba(255,255,255,.04)}
+    header h1{font-size:clamp(28px,4vw,40px);line-height:1.08;margin:8px 0}
+    header p{color:var(--muted);margin:0}
+    .cards{display:grid;grid-template-columns:1fr;gap:16px}
+    @media(min-width:720px){.cards{grid-template-columns:1fr 1fr}}
+    .card{background:linear-gradient(180deg,rgba(255,255,255,.06),rgba(255,255,255,.03));border:1px solid rgba(255,255,255,.08);padding:18px;border-radius:18px;backdrop-filter:blur(6px);box-shadow:0 10px 30px rgba(0,0,0,.25)}
+    .card h2{margin:4px 0 6px;font-size:20px}
+    .card p{color:var(--muted);margin:0 0 12px}
+    .price{font-size:28px;font-weight:700}
+    .strike{opacity:.6;text-decoration:line-through;margin-right:8px}
+    .cta{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:12px 16px;border-radius:12px;font-weight:700;border:0;cursor:pointer;transition:.2s;background:var(--brand);color:#04210f}
+    .cta.alt{background:transparent;color:#e2e8f0;border:1px solid rgba(255,255,255,.18)}
+    .cta.danger{background:var(--danger);color:#fff}
+    .cta.yellow{background:var(--yellow);color:#1f2937}
+    .stack{display:flex;flex-direction:column;gap:10px}
+    .muted{color:var(--muted);font-size:14px}
+    .grid-2{display:grid;grid-template-columns:1fr;gap:12px}
+    @media(min-width:680px){.grid-2{grid-template-columns:1fr 1fr}}
+    section{margin:28px 0}
+    .sep{height:1px;background:linear-gradient(90deg,transparent,rgba(255,255,255,.2),transparent);margin:28px 0}
+    label{font-size:14px;color:var(--muted)}
+    input,select{width:100%;padding:12px 14px;border-radius:12px;border:1px solid rgba(255,255,255,.16);background:#0b1220;color:#e5e7eb}
+    form button{width:100%}
+    small{color:var(--muted)}
+    footer{opacity:.8;text-align:center;margin:28px 0}
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="badge">🎉 <strong>BLACK FRIDAY CETERR</strong> • 10–28/11</div>
+      <h1>Sua chance de <span style="color:var(--accent)">começar</span> ou <span style="color:var(--accent)">regularizar</span> o curso técnico com condições únicas</h1>
+      <p>20% OFF nas mensalidades (parcelas fixas) para novas matrículas. Regularização sem juros para quem já é aluno.</p>
+      <div class="stack" style="margin-top:8px">
+        <div style="display:flex;gap:10px;flex-wrap:wrap;justify-content:center">
+          <a class="cta" href="#quiz" onclick="track('VerQuiz');">🎓 Fazer teste vocacional</a>
+          <a class="cta danger" href="#renegociar" onclick="track('VerRenegociacao');">💳 Renegociar e voltar a estudar</a>
+        </div>
+        <small class="muted">Vagas limitadas. Campanha válida até 28/11.</small>
+      </div>
+    </header>
+
+    <section class="cards">
+      <div class="card">
+        <h2>Novas Matrículas</h2>
+        <p>Desconto válido para turnos noite e sábado. Parcelas fixas durante todo o curso.</p>
+        <div class="price"><span class="strike">R$ 250,00</span> R$ 200,00/mês</div>
+        <div class="muted">Cursos: Técnico em Enfermagem • Técnico em Radiologia</div>
+        <div style="margin-top:12px">
+          <a class="cta" href="#quiz" onclick="track('CTA_Quiz_Header');">Quero meu desconto</a>
+          <button class="cta alt" onclick="openWhats('novo');track('CTA_Whats_Novo');">Falar no WhatsApp</button>
+        </div>
+      </div>
+      
+      <div class="card">
+        <h2>Recuperação de Inadimplência</h2>
+        <p>Zere juros e multas até 28/11 e volte às aulas com bônus de reativação.</p>
+        <ul class="muted" style="padding-left:18px;line-height:1.6">
+          <li>Parcelamento facilitado</li>
+          <li>Condição especial para quitação à vista</li>
+          <li>Atendimento ágil pelo WhatsApp</li>
+        </ul>
+        <div style="margin-top:12px">
+          <a class="cta danger" href="#renegociar" onclick="track('CTA_Renegociar_Header');">Quero regularizar agora</a>
+          <button class="cta alt" onclick="openWhats('inad');track('CTA_Whats_Inad');">Falar no WhatsApp</button>
+        </div>
+      </div>
+    </section>
+
+    <div class="sep"></div>
+
+    <!-- QUIZ VOCACIONAL SIMPLES -->
+    <section id="quiz">
+      <h2>🎓 Teste Vocacional Rápido</h2>
+      <p class="muted">Responda 4 perguntas e veja qual curso tem mais o seu perfil. Leva menos de 1 minuto.</p>
+
+      <form id="quizForm" class="grid-2" onsubmit="event.preventDefault();return calcularQuiz();">
+        <div>
+          <label>1) Você prefere lidar com pessoas ou equipamentos?</label>
+          <select id="q1" required>
+            <option value="">Selecione</option>
+            <option value="pessoas">Lidar com pessoas</option>
+            <option value="equipamentos">Equipamentos/tecnologia</option>
+          </select>
+        </div>
+        <div>
+          <label>2) Você se sente melhor em ambientes...</label>
+          <select id="q2" required>
+            <option value="">Selecione</option>
+            <option value="hospitalares">Hospitalares/assistenciais</option>
+            <option value="diagnostico">Diagnóstico por imagem/labs</option>
+          </select>
+        </div>
+        <div>
+          <label>3) O que mais te motiva?</label>
+          <select id="q3" required>
+            <option value="">Selecione</option>
+            <option value="cuidar">Cuidar e acompanhar pacientes</option>
+            <option value="precisao">Precisão técnica e protocolos</option>
+          </select>
+        </div>
+        <div>
+          <label>4) Turno de preferência</label>
+          <select id="q4" required>
+            <option value="">Selecione</option>
+            <option value="noite">Noite</option>
+            <option value="sabado">Sábado</option>
+            <option value="manha">Manhã</option>
+            <option value="tarde">Tarde</option>
+          </select>
+        </div>
+        <div style="grid-column:1/-1">
+          <button class="cta" type="submit">Ver resultado e garantir desconto</button>
+        </div>
+      </form>
+
+      <div id="quizResult" style="display:none;margin-top:14px" class="card">
+        <div id="resultadoTexto" style="margin-bottom:10px"></div>
+        <div class="stack">
+          <button class="cta" onclick="openWhats('novo');track('Quiz_Whats');">Quero me matricular com 20% OFF</button>
+          <a class="cta yellow" href="#topo" onclick="track('Quiz_VoltarTopo');">Voltar ao início</a>
+          <small class="muted">* Desconto válido até 28/11 — vagas limitadas.</small>
+        </div>
+      </div>
+    </section>
+
+    <div class="sep"></div>
+
+    <!-- RENEGOCIAÇÃO -->
+    <section id="renegociar">
+      <h2>💳 Renegocie e Volte a Estudar</h2>
+      <p class="muted">Preencha seus dados e fale com o financeiro para desbloquear a condição de Black Friday (sem juros até 28/11).</p>
+
+      <form id="inadForm" class="grid-2" onsubmit="event.preventDefault();return abrirWhatsInad();">
+        <div>
+          <label>Seu nome</label>
+          <input id="nomeInad" type="text" required placeholder="Ex.: Ana Souza" />
+        </div>
+        <div>
+          <label>Seu curso</label>
+          <select id="cursoInad" required>
+            <option value="">Selecione</option>
+            <option value="Enfermagem">Enfermagem</option>
+            <option value="Radiologia">Radiologia</option>
+            <option value="Outro">Outro</option>
+          </select>
+        </div>
+        <div style="grid-column:1/-1">
+          <button class="cta danger" type="submit">Quero renegociar sem juros</button>
+        </div>
+        <small class="muted" style="grid-column:1/-1">Ao prosseguir, você será atendido no WhatsApp do CETERR.</small>
+      </form>
+    </section>
+
+    <footer>
+      <div class="muted">CETERR • Boa Vista/RR • WhatsApp: (95) 00000-0000 • @ceterr.oficial</div>
+      <small class="muted">© 2025 CETERR. Termos & Privacidade.</small>
+    </footer>
+  </div>
+
+  <script>
+    // ===== Helper: adicionar UTMs do QR em todos os links =====
+    const utm = new URLSearchParams(window.location.search);
+    const utmStr = utm.toString();
+    function withUtm(url){
+      if(!utmStr) return url;
+      return url + (url.includes('?')?'&':'?') + utmStr;
+    }
+
+    // ===== Tracking custom via Meta Pixel =====
+    function track(event, data={}){ try{ fbq('trackCustom', event, data); }catch(e){} }
+
+    // ===== WhatsApp Deep Links =====
+    const WHATS_NUMBER = '5595XXXXXXXXX'; // SUBSTITUA COM DDI+DDD+NÚMERO, sem espaços
+
+    function openWhats(tipo){
+      const base = `https://wa.me/${WHATS_NUMBER}`;
+      let text = '';
+      if(tipo==='novo'){
+        text = 'Olá! Fiz o teste vocacional do CETERR e quero aproveitar a Black Friday com 20% de desconto.';
+      } else {
+        text = 'Olá! Sou aluno(a) do CETERR e quero renegociar minha situação para voltar a estudar com a Black Friday (sem juros até 28/11).';
+      }
+      const url = withUtm(base + '?text=' + encodeURIComponent(text));
+      window.location.href = url;
+    }
+
+    function calcularQuiz(){
+      const q1 = document.getElementById('q1').value;
+      const q2 = document.getElementById('q2').value;
+      const q3 = document.getElementById('q3').value;
+      const q4 = document.getElementById('q4').value;
+
+      if(!(q1 && q2 && q3 && q4)) return;
+
+      // Lógica simples de pontuação
+      let enf = 0, rad = 0;
+      if(q1==='pessoas') enf++; else if(q1==='equipamentos') rad++;
+      if(q2==='hospitalares') enf++; else if(q2==='diagnostico') rad++;
+      if(q3==='cuidar') enf++; else if(q3==='precisao') rad++;
+      if(q4==='noite' || q4==='sabado'){ enf++; rad++; } // ambos elegíveis para a promo
+
+      const curso = (enf>=rad) ? 'Técnico em Enfermagem' : 'Técnico em Radiologia';
+      const texto = `Resultado: <strong>${curso}</strong>\n<br>Com a Black Friday, você paga <strong>R$ 200,00/mês</strong> (de R$ 250,00) com <strong>parcelas fixas</strong>.\n<br><br>Toque no botão abaixo para falar com nossa equipe e garantir sua vaga.`;
+      const res = document.getElementById('quizResult');
+      document.getElementById('resultadoTexto').innerHTML = texto;
+      res.style.display = 'block';
+      track('QuizConcluido', {curso});
+      res.scrollIntoView({behavior:'smooth'});
+      return false;
+    }
+
+    function abrirWhatsInad(){
+      const nome = (document.getElementById('nomeInad').value||'').trim();
+      const curso = document.getElementById('cursoInad').value;
+      if(!nome || !curso) return;
+      const msg = `Oi, sou ${nome}. Curso: ${curso}. Quero renegociar com as condições da Black Friday (sem juros até 28/11).`;
+      const base = `https://wa.me/${WHATS_NUMBER}`;
+      const url = withUtm(base + '?text=' + encodeURIComponent(msg));
+      track('RenegociacaoWhats', {curso});
+      window.location.href = url;
+      return false;
+    }
+  </script>
+</body>
+</html>
